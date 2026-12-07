@@ -10,6 +10,8 @@ class Order < ApplicationRecord
 
   validates :order_number, presence: true, uniqueness: true
   validates :status, inclusion: { in: STATUSES }
+  validates :payment_id, uniqueness: true, allow_nil: true
+  validates :paid_at, presence: true, if: -> { status == "paid" }
   validates :subtotal, :total, :gst_amount, :pst_amount, :hst_amount,
             numericality: { greater_than_or_equal_to: 0 }
 
