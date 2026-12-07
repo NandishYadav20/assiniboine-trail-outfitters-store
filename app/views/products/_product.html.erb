@@ -1,0 +1,19 @@
+<div class="col fade-card" style="--i: <%= product.id % 8 %>">
+  <div class="card h-100 store-card">
+    <% if product.image.attached? %>
+      <%= image_tag product.image.variant(resize_to_limit: [400, 400]), class: "card-img-top", alt: product.name %>
+    <% end %>
+    <div class="card-body">
+      <h5 class="card-title"><%= link_to product.name, product_path(product) %></h5>
+      <p class="card-text text-muted"><%= product.category.name %></p>
+      <p class="fw-bold mb-0">
+        <% if product.on_sale? %>
+          <span class="text-decoration-line-through text-muted"><%= number_to_currency(product.price) %></span>
+          <span class="price-sale"><%= number_to_currency(product.sale_price) %></span>
+        <% else %>
+          <%= number_to_currency(product.price) %>
+        <% end %>
+      </p>
+    </div>
+  </div>
+</div>

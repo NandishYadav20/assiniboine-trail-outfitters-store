@@ -1,0 +1,35 @@
+<h1 class="h3">Order <%= @order.order_number %></h1>
+<p>
+  Customer: <%= @order.customer.first_name %> <%= @order.customer.last_name %>
+  (<%= @order.customer.email %>)<br>
+  Address: <%= @order.customer.address_line %>, <%= @order.customer.city %>, <%= @order.province.code %> <%= @order.customer.postal_code %>
+</p>
+
+<table class="table">
+  <thead><tr><th>Product</th><th>Qty</th><th>Unit price</th><th>Total</th></tr></thead>
+  <tbody>
+    <% @order.order_items.each do |item| %>
+      <tr>
+        <td><%= item.product.name %></td>
+        <td><%= item.quantity %></td>
+        <td><%= number_to_currency(item.unit_price) %></td>
+        <td><%= number_to_currency(item.unit_price * item.quantity) %></td>
+      </tr>
+    <% end %>
+  </tbody>
+</table>
+
+<table class="table w-auto ms-auto">
+  <tr><th>Subtotal</th><td><%= number_to_currency(@order.subtotal) %></td></tr>
+  <tr><th>GST</th><td><%= number_to_currency(@order.gst_amount) %></td></tr>
+  <tr><th>PST</th><td><%= number_to_currency(@order.pst_amount) %></td></tr>
+  <tr><th>HST</th><td><%= number_to_currency(@order.hst_amount) %></td></tr>
+  <tr><th>Total</th><td><strong><%= number_to_currency(@order.total) %></strong></td></tr>
+</table>
+
+<%= form_with url: admin_order_path(@order), method: :patch, class: "d-flex gap-2 align-items-center" do %>
+  <%= label_tag "order[status]", "Status", class: "form-label mb-0" %>
+  <%= select_tag "order[status]", options_for_select(Order::STATUSES, @order.status), class: "form-select w-auto" %>
+  <%= submit_tag "Update status", name: nil, class: "btn btn-primary" %>
+<% end %>
+<p class="text-muted mt-2">Mark an order as paid manually after payment is received. Online payment is not connected yet.</p>

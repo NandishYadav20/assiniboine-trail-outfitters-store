@@ -1,0 +1,11 @@
+<div class="container mt-3">
+  <% if flash[:cart_added] %>
+    <div class="alert alert-success">
+      Added <%= flash[:cart_added]["quantity"] %> x <strong><%= flash[:cart_added]["name"] %></strong> to your cart.
+    </div>
+  <% end %>
+  <% flash.each do |type, message| %>
+    <% next if type.to_s == "cart_added" %>
+    <div class="alert <%= type.to_s == "alert" ? "alert-danger" : "alert-info" %>"><%= message %></div>
+  <% end %>
+</div>

@@ -1,0 +1,16 @@
+<h1 class="h3">Tax rates</h1>
+<table class="table table-striped align-middle">
+  <thead><tr><th>Province</th><th>Code</th><th>GST</th><th>PST</th><th>HST</th><th></th></tr></thead>
+  <tbody>
+    <% @provinces.each do |province| %>
+      <tr>
+        <td><%= province.name %></td>
+        <td><%= province.code %></td>
+        <td><%= province.gst %></td>
+        <td><%= province.pst %></td>
+        <td><%= province.hst %></td>
+        <td><%= link_to "Edit", edit_admin_province_path(province), class: "btn btn-sm btn-outline-primary" %></td>
+      </tr>
+    <% end %>
+  </tbody>
+</table>

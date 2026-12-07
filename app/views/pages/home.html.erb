@@ -1,0 +1,29 @@
+<section class="hero text-center py-5">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <h1 class="display-5 fw-bold hero-line" style="--d: 0">Assiniboine Trail Outfitters</h1>
+  <p class="lead hero-line" style="--d: 1">Outdoor gear for hiking, camping and winter trails.</p>
+  <div class="stats d-flex justify-content-center gap-5 my-4">
+    <div class="stat">
+      <span class="count" data-count="<%= Product.count %>">0</span>
+      <small>products</small>
+    </div>
+    <div class="stat">
+      <span class="count" data-count="<%= Category.count %>">0</span>
+      <small>categories</small>
+    </div>
+  </div>
+</section>
+
+<div class="d-flex flex-wrap justify-content-center gap-2 mb-4">
+  <% @categories.each do |category| %>
+    <%= link_to category.name, category_path(category), class: "btn btn-outline-primary btn-sm rounded-pill" %>
+  <% end %>
+</div>
+
+<h2 class="h4 section-title mb-3">Latest products</h2>
+<div class="row row-cols-1 row-cols-md-4 g-3">
+  <% @new_products.each do |product| %>
+    <%= render "products/product", product: product %>
+  <% end %>
+</div>

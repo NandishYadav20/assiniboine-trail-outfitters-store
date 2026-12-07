@@ -1,0 +1,22 @@
+<h1 class="h3">All products</h1>
+
+<%= form_with url: products_path, method: :get, class: "d-flex flex-wrap gap-3 align-items-center mb-4" do %>
+  <% { "on_sale" => "On sale", "new_arrivals" => "New (last 3 days)", "recently_updated" => "Recently updated (last 3 days)" }.each do |value, label| %>
+    <div class="form-check">
+      <%= check_box_tag "filters[]", value, @filters.include?(value), id: "filter_#{value}", class: "form-check-input" %>
+      <%= label_tag "filter_#{value}", label, class: "form-check-label" %>
+    </div>
+  <% end %>
+  <%= submit_tag "Apply filters", name: nil, class: "btn btn-primary btn-sm" %>
+<% end %>
+
+<% if @products.empty? %>
+  <p>No products match these filters.</p>
+<% else %>
+  <div class="row row-cols-1 row-cols-md-4 g-3">
+    <% @products.each do |product| %>
+      <%= render "products/product", product: product %>
+    <% end %>
+  </div>
+  <div class="mt-4"><%= paginate @products %></div>
+<% end %>

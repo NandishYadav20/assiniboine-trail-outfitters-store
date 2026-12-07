@@ -1,0 +1,21 @@
+<h1 class="h3">Orders</h1>
+<table class="table table-striped align-middle">
+  <thead>
+    <tr><th>Order</th><th>Customer</th><th>Items</th><th>GST</th><th>PST</th><th>HST</th><th>Total</th><th>Status</th><th></th></tr>
+  </thead>
+  <tbody>
+    <% @orders.each do |order| %>
+      <tr>
+        <td><%= order.order_number %></td>
+        <td><%= order.customer.first_name %> <%= order.customer.last_name %><br><small><%= order.customer.email %></small></td>
+        <td><%= order.order_items.map { |item| "#{item.product.name} x#{item.quantity}" }.join(", ") %></td>
+        <td><%= number_to_currency(order.gst_amount) %></td>
+        <td><%= number_to_currency(order.pst_amount) %></td>
+        <td><%= number_to_currency(order.hst_amount) %></td>
+        <td><%= number_to_currency(order.total) %></td>
+        <td><%= order.status.capitalize %></td>
+        <td><%= link_to "View", admin_order_path(order), class: "btn btn-sm btn-outline-primary" %></td>
+      </tr>
+    <% end %>
+  </tbody>
+</table>
