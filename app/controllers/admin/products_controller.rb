@@ -44,6 +44,6 @@ class Admin::ProductsController < Admin::BaseController
 
   def product_params
     params.require(:product).permit(:name, :sku, :description, :price, :sale_price, :stock_quantity,
-                                    :category_id, :active, :image, :tag_list)
+                                    :category_id, :active, :image, tag_ids: [])
   end
 end
