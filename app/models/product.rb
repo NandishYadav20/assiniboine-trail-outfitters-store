@@ -6,7 +6,7 @@ class Product < ApplicationRecord
   has_one_attached :image
 
   attribute :active, :boolean, default: true
-  validates :active, inclusion: { in: [true, false] }
+  validates :active, inclusion: { in: [ true, false ] }
 
   validates :name, :description, presence: true
   validates :sku, presence: true, uniqueness: true

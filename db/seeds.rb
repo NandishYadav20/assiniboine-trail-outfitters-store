@@ -67,7 +67,7 @@ products.each do |name, category, sku, price, stock, description|
 end
 
 # Feature 1.6: 100 products across 4 categories (Faker-generated, allowed by the marking sheet)
-faker_categories = ["Jackets", "Footwear", "Sleeping Gear", "Tents and Shelter"]
+faker_categories = [ "Jackets", "Footwear", "Sleeping Gear", "Tents and Shelter" ]
 100.times do |i|
   category = Category.find_by!(name: faker_categories[i % faker_categories.size])
   Product.find_or_create_by!(sku: format("ATO-FK-%03d", i + 1)) do |p|
