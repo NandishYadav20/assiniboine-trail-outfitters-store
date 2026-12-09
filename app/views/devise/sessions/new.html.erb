@@ -1,0 +1,28 @@
+<h2>Log in</h2>
+
+<form action="<%= session_path(resource_name) %>" method="post">
+  <input type="hidden" name="authenticity_token" value="<%= form_authenticity_token %>">
+
+  <div class="field">
+    <label for="user_email">Email</label><br />
+    <input autofocus="autofocus" autocomplete="email" type="email" name="user[email]" id="user_email" />
+  </div>
+
+  <div class="field">
+    <label for="user_password">Password</label><br />
+    <input autocomplete="current-password" type="password" name="user[password]" id="user_password" />
+  </div>
+
+  <% if devise_mapping.rememberable? %>
+    <div class="field">
+      <input type="checkbox" name="user[remember_me]" id="user_remember_me" value="1" />
+      <label for="user_remember_me">Remember me</label>
+    </div>
+  <% end %>
+
+  <div class="actions">
+    <input type="submit" name="commit" value="Log in" class="btn btn-primary" />
+  </div>
+</form>
+
+<%= render "devise/shared/links" %>
