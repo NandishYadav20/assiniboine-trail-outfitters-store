@@ -22,3 +22,7 @@ Things you may want to cover:
 * Deployment instructions
 
 * ...
+
+## Running the tests
+
+Run the Rails tests with `rails test`. Run the end-to-end test with `npm install`, then `npm run cy:run` while `rails server` is running.
