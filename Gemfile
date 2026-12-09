@@ -70,3 +70,5 @@ gem "faker", "~> 3.8"
 gem "aws-sdk-s3", require: false
 
 gem "ruby-vips", "~> 2.0"
+
+gem "pg"
