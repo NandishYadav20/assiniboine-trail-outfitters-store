@@ -58,7 +58,7 @@ gem "kaminari", "~> 1.3"
 
 gem "stripe", "~> 21.1"
 gem "google-cloud-storage", "~> 1.62"
-gem "image_processing", "~> 2.2"
+gem "image_processing", "~> 2.3"
 gem "dartsass-rails", "~> 0.5.1"
 
 gem "rubocop", "~> 1.92", group: :development
