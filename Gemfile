@@ -61,7 +61,7 @@ gem "google-cloud-storage", "~> 1.62"
 gem "image_processing", "~> 2.2"
 gem "dartsass-rails", "~> 0.5.1"
 
-gem "rubocop", "~> 1.92", group: :development
+gem "rubocop", "~> 1.93", group: :development
 
 gem "sassc", "~> 2.4"
 
