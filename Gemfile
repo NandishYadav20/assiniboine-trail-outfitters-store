@@ -66,3 +66,7 @@ gem "rubocop", "~> 1.92", group: :development
 gem "sassc", "~> 2.4"
 
 gem "faker", "~> 3.8"
+
+gem "aws-sdk-s3", require: false
+
+gem "ruby-vips", "~> 2.0"
