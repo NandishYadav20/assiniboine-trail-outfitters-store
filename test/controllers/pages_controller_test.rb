@@ -7,6 +7,7 @@ class PagesControllerTest < ActionDispatch::IntegrationTest
   end
 
   test "about page loads" do
+    Page.create!(slug: "about", title: "About Us", body: "About text")
     get about_path
     assert_response :success
   end
