@@ -4,7 +4,7 @@
       <%= image_tag product.image.variant(resize_to_limit: [400, 400]), class: "card-img-top", alt: product.name %>
     <% end %>
     <div class="card-body">
-      <h5 class="card-title"><%= link_to product.name, product_path(product) %></h5>
+      <h2 class="card-title h5"><%= link_to product.name, product_path(product) %></h2>
       <p class="card-text text-muted"><%= product.category.name %></p>
       <p class="fw-bold mb-0">
         <% if product.on_sale? %>
