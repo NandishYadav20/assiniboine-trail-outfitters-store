@@ -38,6 +38,11 @@ categories.each do |name, description|
   Category.find_or_create_by!(name: name) { |c| c.description = description }
 end
 
+tags = %w[boots winter sale waterproof camping hiking]
+tags.each do |name|
+  Tag.find_or_create_by!(name: name)
+end
+
 products = [
   [ "Trail Pro Hiking Jacket", "Jackets", "ATO-JK-001", 189.99, 20, "Waterproof, breathable shell with taped seams for wet spring trails." ],
   [ "Winter Insulated Parka", "Jackets", "ATO-JK-002", 329.00, 12, "Insulated parka rated to -30 C with a hood and storm cuffs." ],
