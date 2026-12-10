@@ -1,0 +1,13 @@
+sku,name,category,price,stock,description,image_file
+ATO-FW-001,Waterproof Hiking Boots,Footwear,149.99,24,"Mid-cut leather hiking boots with a waterproof membrane and rubber lug outsole for rocky day-hike trails.",hiking-boots.png
+ATO-FW-002,Trail Running Shoes,Footwear,119.99,30,"Lightweight trail runners with a grippy outsole and breathable mesh upper.",trail-running-shoes.png
+ATO-FW-003,Merino Wool Hiking Socks (2-Pack),Footwear,24.99,60,"Merino wool blend socks that cushion the foot and wick moisture on long hikes.",merino-socks.png
+ATO-JK-001,Waterproof Rain Jacket,Jackets,139.99,18,"Lightweight waterproof shell with sealed seams and an adjustable hood that packs into its own pocket.",rain-jacket.png
+ATO-JK-002,Insulated Down Puffer Jacket,Jackets,219.99,12,"Warm packable down jacket for cold camp evenings and winter walks.",down-puffer-jacket.png
+ATO-JK-003,Fleece Half-Zip Pullover,Jackets,64.99,25,"Soft midweight fleece with a half-zip for layering on cool mornings.",fleece-pullover.png
+ATO-SL-001,3-Season Sleeping Bag,Sleeping Gear,179.99,15,"Sleeping bag rated to about 0 C with a draft collar and compression sack included.",sleeping-bag.png
+ATO-SL-002,Self-Inflating Sleeping Pad,Sleeping Gear,89.99,20,"Self-inflating foam pad that insulates you from cold ground at night.",sleeping-pad.png
+ATO-TS-001,2-Person Dome Tent,Tents and Shelter,249.99,10,"Freestanding dome tent with a rainfly and two doors, quick to pitch.",dome-tent.png
+ATO-TS-002,Camping Hammock with Rain Tarp,Tents and Shelter,79.99,22,"Lightweight nylon hammock with a rain tarp for keeping dry outdoors.",camping-hammock.png
+ATO-SK-001,Ski Helmet,Ski Equipment,129.99,16,"Adjustable ski helmet with a ventilated shell and a snug fit for alpine runs.",ski-helmet.png
+ATO-SK-002,Ski Goggles with Anti-Fog Lens,Ski Equipment,89.99,20,"Ski goggles with a double-lens anti-fog coating and a cylindrical lens for good visibility.",ski-goggles.png

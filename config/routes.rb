@@ -29,6 +29,7 @@ Rails.application.routes.draw do
 
   namespace :admin do
     resource :session, only: %i[new create destroy], path: "login"
+    get "logout", to: "sessions#destroy", as: :admin_logout
     resources :products, except: :show
     resources :categories, except: :show
     resources :orders, only: %i[index show update]

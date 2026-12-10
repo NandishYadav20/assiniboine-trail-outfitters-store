@@ -35,7 +35,7 @@
           <li class="nav-item"><%= link_to "Orders", admin_orders_path, class: "nav-link" %></li>
           <li class="nav-item"><%= link_to "Tax rates", admin_provinces_path, class: "nav-link" %></li>
           <li class="nav-item"><%= link_to "Pages", admin_pages_path, class: "nav-link" %></li>
-          <li class="nav-item"><%= link_to "Admin log out", admin_session_path, data: { turbo_method: :delete }, class: "nav-link" %></li>
+          <li class="nav-item"><%= link_to "Admin log out", admin_logout_path, class: "nav-link" %></li>
         <% else %>
           <li class="nav-item"><%= link_to "Admin login", new_admin_session_path, class: "nav-link" %></li>
         <% end %>
