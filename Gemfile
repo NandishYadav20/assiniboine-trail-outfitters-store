@@ -57,7 +57,7 @@ gem "devise", "~> 5.0"
 gem "kaminari", "~> 1.3"
 
 gem "stripe", "~> 21.1"
-gem "google-cloud-storage", "~> 1.62"
+gem "google-cloud-storage", "~> 1.63"
 gem "image_processing", "~> 2.2"
 gem "dartsass-rails", "~> 0.5.1"
 
